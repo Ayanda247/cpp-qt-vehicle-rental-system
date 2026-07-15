@@ -1,0 +1,3 @@
+# Vehicle Rental Data
+Car|L2344|Lexus|LX-Fast|990|1|2
+Motorcycle|B1256|BMW|XLR|123|0|600
